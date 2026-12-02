@@ -19,6 +19,8 @@ CART 470 weekly journals
 
 [week 10](https://github.com/sherwinduran/CART470-Journals/blob/main/week-10)
 
+[week 11](https://github.com/sherwinduran/CART470-Journals/blob/main/week-11)
+
 Living Learning Contract
 
 [living learning contract](https://github.com/sherwinduran/CART470-Journals/blob/main/LivingLearningContract-teamF.pdf)
